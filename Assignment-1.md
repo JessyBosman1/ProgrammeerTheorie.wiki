@@ -1,7 +1,7 @@
-# bruteForceA.py
+## bruteForceA.py
 
-# randomA.py
+## randomA.py
 
-# randomLogicA.py
+## randomLogicA.py
 
-# vectorBasedA.py
+## vectorBasedA.py
