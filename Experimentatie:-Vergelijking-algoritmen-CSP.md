@@ -1,16 +1,31 @@
 # Overzicht verschillende algoritmes
 | Algoritme                             | Aantal parcels |
 |---------------------------------------|----------------|
-| Brute Force                           | -               |
+| Brute Force                           | 72              |
 | Random                                | 79             |
 | Random met hervulling Cygnus & Dragon | 80             |
 | Vector Based                          | 68             |
 | Hill Climber                          |  -              |
+| Logica solution                         |  -              |
 
-# RandomA.py
-**Totaal aantal parcels:** 79 
-**Tijd tot antwoord:**  468.6 seconde 
-**Iteraties laten runnen zonder verbetering**: 30 miljoen  
+# bruteForceA.py
+**Totaal aantal parcels:** 72  
+**Tijd tot antwoord:**  0.46 seconde   
+**Iteraties laten runnen zonder verbetering**: rond de 30 miljoen  
+
+
+|                          | Progress                                                                                                                                              | Cygnus                                                                                                       | Kounotori                                                                                                                                                                                                                                                | Dragon                                                                                                                                                                                                 |
+|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Parcels                  | 'CL1#1', 'CL1#2', 'CL1#3', 'CL1#4', 'CL1#5', 'CL1#6', 'CL1#7', 'CL1#8', 'CL1#9', 'CL1#10', 'CL1#11', 'CL1#12', 'CL1#13', 'CL1#14', 'CL1#15', 'CL1#94' | 'CL1#16', 'CL1#17', 'CL1#18', 'CL1#19', 'CL1#20', 'CL1#21', 'CL1#22', 'CL1#23', 'CL1#24', 'CL1#25', 'CL1#56' | 'CL1#26', 'CL1#27', 'CL1#28', 'CL1#29', 'CL1#30', 'CL1#31', 'CL1#32', 'CL1#33', 'CL1#34', 'CL1#35', 'CL1#36', 'CL1#37', 'CL1#38', 'CL1#39', 'CL1#40', 'CL1#41', 'CL1#42', 'CL1#43', 'CL1#44', 'CL1#45', 'CL1#46', 'CL1#47', 'CL1#48', 'CL1#49', 'CL1#50' | 'CL1#51', 'CL1#52', 'CL1#53', 'CL1#54', 'CL1#55', 'CL1#57', 'CL1#58', 'CL1#59', 'CL1#60', 'CL1#61', 'CL1#62', 'CL1#63', 'CL1#64', 'CL1#65', 'CL1#66', 'CL1#67', 'CL1#68', 'CL1#69', 'CL1#70', 'CL1#71' |
+| Percentage volume gevuld | 99,47%                                                                                                                                                | 30,23%                                                                                                       | 98,79%                                                                                                                                                                                                                                                   | 99,94%                                                                                                                                                                                                 |
+| Percentage massa gevuld  | 99,77%                                                                                                                                                | 99,49%                                                                                                       | 79,80%                                                                                                                                                                                                                                                   | 53,79%                                                                                                                                                                                                 |
+| Aantal parcels           | 16                                                                                                                                                    | 11                                                                                                           | 25                                                                                                                                                                                                                                                       | 20                                                                                                                                                                                                     |
+
+
+# randomA.py
+**Totaal aantal parcels:** 79  
+**Tijd tot antwoord:**  468.6 seconde   
+**Iteraties laten runnen zonder verbetering**: rond de 30 miljoen  
 
 
 |                          | Progress                                                                                                                                           | Cygnus                                                                                                                                   | Kounotori                                                                                                                                                                                                                                                                                      | Dragon                                                                                                                                                                                                        |
@@ -21,7 +36,7 @@
 | Aantal parcels           | 15                                                                                                                                                 | 14                                                                                                                                       | 29                                                                                                                                                                                                                                                                                             | 21                                                                                                                                                                                                            |
 
 
-# RandomLogicA.py
+# randomLogicA.py
 **Totaal aantal parcels:** 80  
 **Tijd tot antwoord:** 13.2 seconde
 
@@ -34,7 +49,7 @@
 | Aantal parcels | 15 | 16 | 29 | 20 |
 
 
-# VectorBasedA.py
+# vectorBasedA.py
 **Totaal aantal parcels:** 68  
 **Tijd tot antwoord:** 110.16 seconde
 
