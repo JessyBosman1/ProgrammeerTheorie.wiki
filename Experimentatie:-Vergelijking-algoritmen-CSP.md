@@ -1,6 +1,6 @@
 # RandomLogicA.py
-Totaal aantal parcels: 80
-Tijd tot antwoord: 13.2 seconde
+**Totaal aantal parcels:** 80  
+**Tijd tot antwoord:** 13.2 seconde
 
 
 |                          | Progress                                                                                                                                            | Cygnus                                                                                                                                                     | Kounotori                                                                                                                                                                                                                                                                                     | Dragon                                                                                                                                                                                                  |
