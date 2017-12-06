@@ -34,3 +34,5 @@ Nadelen:
 ## vectorBasedA.py
 
 ## hillClimber.py
+
+## SolutionA.py
