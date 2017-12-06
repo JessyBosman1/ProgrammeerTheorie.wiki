@@ -1,3 +1,12 @@
+# Overzicht verschillende algoritmes
+| Algoritme                             | Aantal parcels |
+|---------------------------------------|----------------|
+| Brute Force                           | -               |
+| Random                                | 79             |
+| Random met hervulling Cygnus & Dragon | 80             |
+| Vector Based                          |  -              |
+| Hill Climber                          |  -              |
+
 # RandomLogicA.py
 **Totaal aantal parcels:** 80  
 **Tijd tot antwoord:** 13.2 seconde
