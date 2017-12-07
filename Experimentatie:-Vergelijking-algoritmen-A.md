@@ -11,6 +11,15 @@
 # Conclusie
 Om een antwoord te geven op vraag a: _"Verdeel de parcels van cargolist 1 over de vier spacecrafts. Is het mogelijk om 97 parcels mee te nemen?"_, zijn verschillende algoritmes geschreven. Sommige algoritmes gaan langs elke optie in de state space (Random, Brute force & hill climber), waardoor het niet mogelijk is om deze compleet uit te voeren (state space doorrekenen zou ongeveer 2 jaar duren). Andere berekenen een antwoord op basis van assumpties (Random met hervulling, vectorbased en logica gebasseerd). Uiteindelijk is de hill climber het algoritme met de hoogste uitkomst: 84 parcels. 
 
+Hieronder zijn details te zien over hoe de verschillende algoritmen de spacecrafts vullen, met daarnaast de tijd waarbij het antwoord gevonden wordt. [Klik hier om een uitgebreidere uitleg van elk algoritme te lezen.](https://github.com/JessyBosman1/ProgrammeerTheorie/wiki/Algemene-beschrijving-algortimen)
+
+# Gedachtengang achter de algoritmen
+Brute force vindt vrij snel zijn hoogste score, aangezien deze heel lang nodig heeft om de state space door te rekenen, omdat deze begint met een gesorteerde lijst en elke permutatie van de lijst afgaat. Deze vindt dan ook niet snel een hogere score (na 30 miljoen iteraties hebben wij geen hogere uitkomst gevonden).
+
+Random vindt sneller een hoog antwoord, aangezien deze telkens een random volgorde van parcels neemt. Echter zijn er zoveel opties dat de kans klein is dat er een hogere score gevonden wordt dan 79 (gebasseerd op het feit dat deze na 30 miljoen iteraties niet hoger heeft gevonden). Echter viel ons op dat Cygnus en Dragon nooit het volume en het gewicht beide gevuld krijgen boven de 90%. Aan de hand hiervan stelden wij de volgende hypothese op: _"Cygnus en Dragon hebben vrij veel ruimte/massa over na het random vullen, dus kan het hervullen van deze spacecrafts een hogere score opleveren"_. Deze hypothese was juist maar leverde maar 1 extra parcel op.
+
+Hierna stelden wij de volgende hypothese op: _"Door de kijken naar een vector, berekend uit het volume en gewicht, van de spacecrafts en parcels, kunnen de spacecrafts optimaler gevuld worden dan het random algoritme doet"_. Deze hypothese was onjuist. Echter kwam daarna het idee om apart naar de massa en het volume te kijken, waar het logica gebasseerde/greedy algoritme uit voorkwam. Deze vond een stuk hogere score. Echter waren wij nog niet tevreden met het resultaat, dus is er een hill climber toegepast, die uiteindelijk nog iets hoger uitkomt.
+
 
 
 # Details over de verschillende algoritmen
