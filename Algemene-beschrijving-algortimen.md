@@ -22,7 +22,7 @@ Nadelen:
 
 ## randomLogicA.py
 
-Dit algoritme is een uitbreiding op het random algoritme. In plaats van opnieuw te beginnen na elke random lijst met parcels afgewerkt te hebben gaat dit algoritme door met rekenen. De  minst "goed" gevulde schepen (de schepen met een scheve verdeling) worden leeggemaakt en de parcels uit deze schepen worden terug in de pool met nog niet gevulde parcels gestopt. Vervolgens worden deze schepen weer een x aantal keer random gevuld met de beschikbare parcels. 
+Dit algoritme is een uitbreiding op het random algoritme. In plaats van opnieuw te beginnen na elke random lijst met parcels afgewerkt te hebben gaat dit algoritme door met rekenen. De  minst "goed" gevulde schepen (de schepen met een scheve verdeling) worden leeggemaakt en de parcels uit deze schepen worden terug in de pool met nog niet gevulde parcels gestopt. Vervolgens worden deze schepen weer een x aantal keer random gevuld met de beschikbare parcels. De minst gevulde schepen zijn over het algemeen Cygnus en Dragon. 
 
 Voordelen:
 * Vindt (over het algemeen) sneller hoge antwoorden dan Random.
@@ -33,6 +33,32 @@ Nadelen:
 
 ## vectorBasedA.py
 
-## hillClimber.py
+Dit algoritme vult de schepen aan de hand van een berekende vector uit het gewicht en het volume. Het matcht de vector van een parcel met de vector van het schip, en vult het schip dus aan de hand van een verhouding.
+
+Voordelen:
+* Algoritme vindt slechts een antwoord
+
+Nadelen:
+* Vector hoeft niet de optimale manier van het vullen van schepen te zijn.
+
 
 ## SolutionA.py
+
+Dit algoritme kijkt na het toevoegen van elke parcel naar het percentage weight en het percentage volume dat het schip nog vrij heeft. Het algoritme probeert de schepen zo te vullen dat deze percentages gelijk op lopen. Wanneer er bijvoorbeeld meer volume vrij is dan weight, wordt er een pakketje met een hoger volume toegevoegt.
+
+Voordelen:
+* Test de assumptie dat een schip optimaal gevuld kan worden door het toegevoegde percentage volume en weight gelijk te proberen houden
+
+Nadelen:
+* Dit hoeft niet de optimale verdeling te zijn
+
+## hillClimber.py
+
+Dit algoritme neemt als startpunt de uitkomst van SolutionA.py. Hierna maakt het steeds kleine aanpassingen door een aantal parcels uit de spacecrafts te halen en de vrijgekomen ruimte opnieuw te vullen. Wanneer het totaal aantal parcels of het percentage van hoe vol de spacecrafts hoger is dan de vorige iteratie, neemt het algoritme deze als beginpunt voor de volgende aanpasing.
+
+Voordelen:
+* Vind sneller een antwoord dan een brute force of random algoritme
+
+Nadeel:
+* Niet mogelijk om alle mogelijkheden langs te gaan
+
