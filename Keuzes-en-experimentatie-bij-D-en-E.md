@@ -2,6 +2,11 @@
 
 # Experimentatie D
 Bij D hebben we eerst een random algoritme gescreven, om te kijken hoe de kosten vallen als de schepen random ingedeeld worden. Daarna hebben wij de hillclimber aangepast dat deze optimaler runt voor vraag D, aangezien wij dachten dat dit een betere oplossing kan geven. 
+Momenteel komt de hillclimber het goedkoopst uit:
+* Random: 34562143500 dollar met 11 keer vliegen
+* HillClimber: 23456234500 met 8 keer vliegen
+
+**Echter willen we de hillclimber nog optimaliseren**
 
 # Experimentatie E
 Bij E dachten wij: _wat nou als het het goedkoopste/meestoptimaal vulbare spacecraft alleen maar stuurt, en de rest niet stuurt? Zal dit goedkoper zijn?_  
