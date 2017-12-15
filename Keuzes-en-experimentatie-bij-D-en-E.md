@@ -13,7 +13,7 @@ Bij E dachten wij: _wat nou als het het goedkoopste/meestoptimaal vulbare spacec
 Hiervoor is het algoritme Send1Spacecraft.py geschreven, die berekend hoe duur het is om een spacecraft te sturen, bij elk spacecraft. Het bleek niet goedkoper te zijn dan bij vraag D
 
 Hierna dachten wij _wat als je probeert combinaties van schepen te optimaliseren?_  
-Dit zal waarschijnlijk goedkoper zijn maar kunnen we nu nog niet zeggen aangezien het algoritme nog niet af is.
+Dit zal waarschijnlijk goedkoper zijn maar kunnen we nu nog niet zeggen aangezien het algoritme nog niet af is. We zijn momenteel bezig met een hillclimber schrijven om hier ook een "optimale" vulling te zoeken.
 
 
 
