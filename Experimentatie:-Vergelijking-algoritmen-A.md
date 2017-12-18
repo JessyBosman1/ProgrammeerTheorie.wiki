@@ -4,7 +4,7 @@
 | Brute Force                           | 72              |
 | Random                                | 79             |
 | Random met hervulling Cygnus & Dragon | 80             |
-| Vector Based                          | 68             |
+| Vector Based/Greedy                          | 68             |
 | 'Logica gebasseerd'/Greedy|  83              |
 | Hill Climber                          |  84             |
 
