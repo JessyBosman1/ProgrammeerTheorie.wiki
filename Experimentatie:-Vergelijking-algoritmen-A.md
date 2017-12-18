@@ -95,7 +95,7 @@ Daarnaast is ook een verdeling van de parcels over de spacecrafts te zien. Echte
 
 
 ## Hill climber - hillclimber.py
-**Totaal aantal parcels:** 68  
+**Totaal aantal parcels:** 84  
 **Tijd tot antwoord:** 160.3 seconde  
 **Iteraties laten runnen zonder verbetering**: rond de 70 miljoen   
 
