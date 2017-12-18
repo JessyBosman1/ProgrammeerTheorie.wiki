@@ -8,6 +8,8 @@
 | 'Logica gebasseerd'/Greedy|  83              |
 | Hill Climber                          |  84             |
 
+![Plot differences](https://github.com/JessyBosman1/ProgrammeerTheorie/blob/master/scripts/visualization/72e35113-6607-4334-a1d0-740f926f3127.jpg)
+
 # Conclusie
 Om een antwoord te geven op vraag a: _"Verdeel de parcels van cargolist 1 over de vier spacecrafts. Is het mogelijk om 97 parcels mee te nemen?"_, zijn verschillende algoritmes geschreven. Sommige algoritmes gaan langs elke optie in de state space (Random, Brute force & hill climber), waardoor het niet mogelijk is om deze compleet uit te voeren (state space doorrekenen zou ongeveer 2 jaar duren). Andere berekenen een antwoord op basis van assumpties (Random met hervulling, vectorbased en logica gebasseerd). Uiteindelijk is de hill climber het algoritme met de hoogste uitkomst: 84 parcels. 
 
