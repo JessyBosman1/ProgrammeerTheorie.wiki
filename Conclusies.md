@@ -1,3 +1,13 @@
+# State space
+## A, B, C
+100 parcels → 100! → 9.33E+157 mogelijkheden. Neem een bruteforce, er tussen 100! verschillende volgordes worden gevormd, waarop de parcels in de schepen kunnen worden gestopt.
+
+## D
+Bij een bruteforce, waar telkens de schepen dezelfde volgorde aanhouden, zijn er 1250! = 1.648115996E+3330 mogelijkheden waarop de parcels in de spacecraft kunnen worden gedaan.
+
+## E 
+De state space is gigantisch. nPr(1250 + 6-1), gesimplificeerd (geen verschil in parcels en schepen). Ervan uitgaand dat een schip 0 of meer parcels vervoert en dat er geen massalimiet per schip is en dat de schepen niet onderscheidbaar zijn en dat de parcels niet onderscheidbaar zijn.
+
 # A
 a. _Verdeel de parcels van cargolist 1 over de vier spacecrafts. Is het mogelijk om 97 parcels mee te nemen?_  
 Het hoogst door ons gevonden aantal parcels wat mee kan, is 84. Dus nee, wij hebben niet kunnen vinden dat er 97 parcels mee kunnen.
