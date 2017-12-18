@@ -1,3 +1,9 @@
+# B
+Aangezien er bij A uitkwam dat het hoogste aantal parcel door ons gevonden uitkwam op 84, hebben wij bij B enkel de kosten berekend die hier bij horen. Door de hillclimber van A zijn er 308 verschillende combinaties van parcels gevonden die op 84 parcels totaal uitkwamen. De laagste kosten hiervan waren: $1682797850 met de neppe fuel to weight waardes en $1687870000. 
+
+# C
+Bij C doe je eigenlijk hetzelfde als bij A en B, alleen met een andere cargolist. Hierdoor leek het ons logisch om alleen de hoogst uitgekomen algoritmes van A te testen. Wij hebben hierom de random en de hillclimber getest. Het random algoritme kwam uit op dat er 64 parcels mee kunnen. De hillclimber kwam uit op dat er 74 parcels mee kunnen. De kosten die hierbij horen zijn: $1699122250 en met de neppe fuel to weight waardes: $1704875900.
+
 # Algoritmes en experimentatie bij D
 Bij D hebben we eerst een random algoritme gescreven, om te kijken hoe de kosten vallen als de schepen random ingedeeld worden. Daarna hebben wij de hillclimber aangepast dat deze optimaler runt voor vraag D, aangezien wij dachten dat dit een betere oplossing kan geven. Er zijn in totaal 2 aanpassingen op de hillclimber geschreven. Echter heeft een nooit een antwoord op geleverd, ondanks dat deze 48 uur gerunt heeft. Deze resultaten kunnen wij dus niet met elkaar vergelijken.
 Momenteel komt de hillclimber het goedkoopst uit:
