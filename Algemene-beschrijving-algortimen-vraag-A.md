@@ -42,7 +42,7 @@ Nadelen:
 * Vector hoeft niet de optimale manier van het vullen van schepen te zijn.
 
 
-## 'Logica gebasseerd'/Greedy (SolutionA.py)
+## 'Logica gebasseerd'/Greedy (logicalSolutionA.py)
 
 Dit algoritme kijkt na het toevoegen van elke parcel naar het percentage weight en het percentage volume dat het schip nog vrij heeft. Het algoritme probeert de schepen zo te vullen dat deze percentages gelijk op lopen. Wanneer er bijvoorbeeld meer volume vrij is dan weight, wordt er een pakketje met een hoger volume toegevoegt.
 
