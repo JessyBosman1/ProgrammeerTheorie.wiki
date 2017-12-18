@@ -7,7 +7,7 @@ De kosten van de random zijn $33801710600.
 De kosten van de random zijn $30186023600.
 
 
-# Algoritmes en experimentatie bij C
+# Algoritmes en experimentatie bij E
 Bij E dachten wij: _wat nou als het het goedkoopste/meestoptimaal vulbare spacecraft alleen maar stuurt, en de rest niet stuurt? Zal dit goedkoper zijn?_  
 Hiervoor is het algoritme randomSingleCraft.py geschreven, die berekend hoe duur het is om een spacecraft te blijven sturen, totdat de parcellist leeg is. Het bleek goedkoper te zijn dan bij vraag D.
 
