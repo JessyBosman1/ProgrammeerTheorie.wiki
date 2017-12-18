@@ -72,6 +72,8 @@ Daarnaast is ook een verdeling van de parcels over de spacecrafts te zien. Echte
 | Percentage massa gevuld  | 99,62%                                                                                                                                              | 98,39%                                                                                                                                                     | 97,69%                                                                                                                                                                                                                                                                                        | 54,18%                                                                                                                                                                                                  |
 | Aantal parcels | 15 | 16 | 29 | 20 |
 
+![Plot Random](https://github.com/JessyBosman1/ProgrammeerTheorie/blob/master/scripts/visualization/529ba32e-b4a3-407b-9ae2-ca22a53e083f.jpg)
+
 ## Vector based - vectorBasedA.py
 **Totaal aantal parcels:** 68  
 **Tijd tot antwoord:** 110.16 seconde
@@ -97,6 +99,8 @@ Daarnaast is ook een verdeling van de parcels over de spacecrafts te zien. Echte
 | Percentage massa gevuld  | 92,75%                                                                                                                                   | 98,72%                                                                                                                                                                           | 90,62%                                                                                                                                                                                                                                                          | 66,11%                                                                                                                                                                                                                                                  |
 | Aantal parcels           | 14                                                                                                                                       | 18                                                                                                                                                                               | 26                                                                                                                                                                                                                                                              | 25                                                                                                                                                                                                                                                      |
 
+
+![Plot Random](https://github.com/JessyBosman1/ProgrammeerTheorie/blob/master/scripts/visualization/0242320f-48f6-4875-907f-7a8b403310aa.jpg)
 
 ## Hill climber - hillclimber.py
 **Totaal aantal parcels:** 84  
