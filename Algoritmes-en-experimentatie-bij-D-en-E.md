@@ -1,5 +1,5 @@
 # Algoritmes en experimentatie bij D
-Bij D hebben we eerst een random algoritme gescreven, om te kijken hoe de kosten vallen als de schepen random ingedeeld worden. Daarna hebben wij de hillclimber aangepast dat deze optimaler runt voor vraag D, aangezien wij dachten dat dit een betere oplossing kan geven. Er zijn in totaal 2 aanpassingen op de hillclimber geschreven. Echter heeft een nooit een antwoord op geleverd.
+Bij D hebben we eerst een random algoritme gescreven, om te kijken hoe de kosten vallen als de schepen random ingedeeld worden. Daarna hebben wij de hillclimber aangepast dat deze optimaler runt voor vraag D, aangezien wij dachten dat dit een betere oplossing kan geven. Er zijn in totaal 2 aanpassingen op de hillclimber geschreven. Echter heeft een nooit een antwoord op geleverd, ondanks dat deze 48 uur gerunt heeft. Deze resultaten kunnen wij dus niet met elkaar vergelijken.
 Momenteel komt de hillclimber het goedkoopst uit:
 * Random: 10 x 6 schepen sturen en 1 x 2 schepen sturen (4 schepen vliegen dus 10 keer en 2 schepen 11 keer)
 * HillClimber: 8 x 6 schepen sturen en 1 x 4 schepen sturen (4 schepen vliegen 9 keer en 2 vliegen 8)
